@@ -1,0 +1,20 @@
+ProBuilder [Unity Store] - Herramientas extras de Geometria
+https://docs.unity3d.com/Packages/com.unity.probuilder@5.1/manual/index.html
+
+TextMeshPro [Unity Store] - Editor de Texto avanzado
+https://docs.unity3d.com/Packages/com.unity.textmeshpro@3.0/manual/index.html
+
+Bézier Path Creator [Github] - Creador de caminos
+https://github.com/SebLague/Path-Creator
+
+Cinemachine [Unity Store] - Herramientas de camara avanzadas
+https://docs.unity3d.com/Packages/com.unity.cinemachine@2.8/manual/index.html
+
+Character Controller Pro [Unity Store] - Control de personaje en 2D y 3D
+https://lightbug14.gitbook.io/ccp
+
+Free Double Sided Shaders [Unity Store] - Shader para objetos con dos lados
+https://assetstore.unity.com/packages/p/free-double-sided-shaders-23087
+
+2D Sprite [Unity Store] - Maneja lo referente a Sprites en 2D
+https://docs.unity3d.com/Packages/com.unity.2d.sprite@1.0/manual/index.html

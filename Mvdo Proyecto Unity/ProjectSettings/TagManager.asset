@@ -16,6 +16,16 @@ TagManager:
   - Ground
   - PlayerDetection
   - PlayerHitboxTag
+  - Invisible
+  - LockObject
+  - NPC
+  - Enemy
+  - Half Pipe
+  - HPTrajectory
+  - Box
+  - SpringObject
+  - DashObject
+  - Obstacle
   layers:
   - Default
   - TransparentFX
@@ -26,13 +36,13 @@ TagManager:
   - 
   - 
   - One Way Platform
-  - Player
-  - Monedas
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Ramp
+  - Half Pipe
+  - Invisible
+  - Player1
+  - Half Ramp
+  - HPTrajectory
+  - Rebound
   - 
   - 
   - 

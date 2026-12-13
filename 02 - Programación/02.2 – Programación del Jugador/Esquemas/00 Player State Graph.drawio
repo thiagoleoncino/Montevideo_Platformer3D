@@ -1,0 +1,88 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Página-1" id="TtR5to-oohCthCgxCr7N">
+    <mxGraphModel dx="815" dy="485" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PeWiXmYQrxSVT2_Hujlb-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#0050ef;strokeColor=#001DBC;strokeWidth=3;" parent="1" source="PeWiXmYQrxSVT2_Hujlb-2" target="PeWiXmYQrxSVT2_Hujlb-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PeWiXmYQrxSVT2_Hujlb-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#0050ef;strokeColor=#001DBC;strokeWidth=3;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="PeWiXmYQrxSVT2_Hujlb-6" target="PeWiXmYQrxSVT2_Hujlb-4" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="871" y="420" as="sourcePoint" />
+            <mxPoint x="370" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PeWiXmYQrxSVT2_Hujlb-15" value="Fail State" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="468.33" y="250" width="53.33" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WbAnI61yPUeKHW3qgHZ0-2" value="&lt;p style=&quot;language:es-MX;margin-top:0pt;margin-bottom:0pt;margin-left:0in;&lt;br/&gt;text-align:justify;text-justify:inter-ideograph;direction:ltr;unicode-bidi:&lt;br/&gt;embed;mso-line-break-override:none;word-break:normal;punctuation-wrap:hanging&quot;&gt;&lt;span style=&quot;font-size: 14pt;&quot;&gt;&lt;b&gt;Z-Lock&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="200" y="40" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WbAnI61yPUeKHW3qgHZ0-3" value="&lt;p style=&quot;language:es-MX;margin-top:0pt;margin-bottom:0pt;margin-left:0in;&lt;br/&gt;text-align:justify;text-justify:inter-ideograph;direction:ltr;unicode-bidi:&lt;br/&gt;embed;mso-line-break-override:none;word-break:normal;punctuation-wrap:hanging&quot;&gt;&lt;span style=&quot;font-size: 14pt;&quot;&gt;&lt;b&gt;Combo Counter&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="200" y="80" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WbAnI61yPUeKHW3qgHZ0-4" value="&lt;p style=&quot;language:es-MX;margin-top:0pt;margin-bottom:0pt;margin-left:0in;&lt;br/&gt;text-align:justify;text-justify:inter-ideograph;direction:ltr;unicode-bidi:&lt;br/&gt;embed;mso-line-break-override:none;word-break:normal;punctuation-wrap:hanging&quot;&gt;&lt;span style=&quot;font-size: 14pt;&quot;&gt;&lt;b&gt;Trick Inputs&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="200" y="120" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WbAnI61yPUeKHW3qgHZ0-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#0050ef;strokeColor=#001DBC;strokeWidth=3;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.631;exitY=1.001;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="PeWiXmYQrxSVT2_Hujlb-4" target="PeWiXmYQrxSVT2_Hujlb-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="280" as="sourcePoint" />
+            <mxPoint x="550" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WbAnI61yPUeKHW3qgHZ0-10" value="Switch" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="301.66" y="360" width="36.67" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WbAnI61yPUeKHW3qgHZ0-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#0050ef;strokeColor=#001DBC;strokeWidth=3;entryX=0.366;entryY=1.001;entryDx=0;entryDy=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryPerimeter=0;" edge="1" parent="1" source="PeWiXmYQrxSVT2_Hujlb-8" target="PeWiXmYQrxSVT2_Hujlb-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="330" as="sourcePoint" />
+            <mxPoint x="400" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WbAnI61yPUeKHW3qgHZ0-12" value="Frenar" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="250" y="360" width="36.67" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WbAnI61yPUeKHW3qgHZ0-14" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#0050ef;strokeColor=#001DBC;strokeWidth=3;entryX=0.5;entryY=1;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;startArrow=classic;startFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="PeWiXmYQrxSVT2_Hujlb-8" target="PeWiXmYQrxSVT2_Hujlb-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="380" as="sourcePoint" />
+            <mxPoint x="410" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PeWiXmYQrxSVT2_Hujlb-14" value="Truco / Objeto" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="658.33" y="360" width="73.34" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="PeWiXmYQrxSVT2_Hujlb-6" value="&lt;p style=&quot;language:es-MX;margin-top:0pt;margin-bottom:0pt;margin-left:0in;&lt;br/&gt;text-align:justify;text-justify:inter-ideograph;direction:ltr;unicode-bidi:&lt;br/&gt;embed;mso-line-break-override:none;word-break:normal;punctuation-wrap:hanging&quot;&gt;&lt;span style=&quot;font-size: 14pt;&quot;&gt;&lt;b&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;Trick Movement&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px; color: rgb(255, 255, 255);&quot;&gt;-&amp;nbsp;&lt;span style=&quot;text-indent: -0.19in; background-color: transparent; color: white;&quot;&gt;Rail Grind&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px; color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;text-indent: -0.19in; background-color: transparent; color: white;&quot;&gt;- Tricks Animation&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px; color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;text-indent: -0.19in; background-color: transparent; color: white;&quot;&gt;- Manuals&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px; color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;text-indent: -0.19in; background-color: transparent; color: white;&quot;&gt;- Balance bar&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-indent: -18.24px; text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font color=&quot;#ffffff&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - Wall Jump / Ride&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px; color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;text-indent: -0.19in; background-color: transparent; color: white;&quot;&gt;- Objetos del escenario&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=top;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="600" y="200" width="190" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="PeWiXmYQrxSVT2_Hujlb-8" value="&lt;p style=&quot;language:es-MX;margin-top:0pt;margin-bottom:0pt;margin-left:0in;&lt;br/&gt;text-align:justify;text-justify:inter-ideograph;direction:ltr;unicode-bidi:&lt;br/&gt;embed;mso-line-break-override:none;word-break:normal;punctuation-wrap:hanging&quot;&gt;&lt;span style=&quot;font-size: 14pt;&quot;&gt;&lt;b&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;Inertia Movement&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px; color: rgb(255, 255, 255);&quot;&gt;- Head first movement&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px; color: rgb(255, 255, 255);&quot;&gt;-&amp;nbsp;&lt;span style=&quot;color: white;&quot;&gt;Impulso / Salto Cargado&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px; color: rgb(255, 255, 255);&quot;&gt;-&amp;nbsp;&lt;span style=&quot;color: white;&quot;&gt;Rampas / Half Pipes&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px; color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;color: white;&quot;&gt;- Drift / Turbo&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px; color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;color: white;&quot;&gt;- Attacks / Homing / Charge&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=top;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="400" y="360" width="190" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="PeWiXmYQrxSVT2_Hujlb-4" value="&lt;p style=&quot;language:es-MX;margin-top:0pt;margin-bottom:0pt;margin-left:0in;&lt;br/&gt;text-align:justify;text-justify:inter-ideograph;direction:ltr;unicode-bidi:&lt;br/&gt;embed;mso-line-break-override:none;word-break:normal;punctuation-wrap:hanging&quot;&gt;&lt;span style=&quot;font-size: 14pt;&quot;&gt;&lt;b&gt;Normal Movement&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;font-size: 11px; background-color: transparent;&quot;&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;- Caminar / Correr&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;-&amp;nbsp;&lt;span style=&quot;&quot;&gt;Salto neutral&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;&quot;&gt;&lt;span style=&quot;&quot;&gt;- Ledge Grab&lt;/span&gt;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0.19in; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;-&amp;nbsp;&lt;span style=&quot;&quot;&gt;Interacción con &lt;/span&gt;&lt;span style=&quot;&quot;&gt;NPCs&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=top;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fillColor=#0050ef;fontColor=#FFFFFF;strokeColor=#001DBC;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="200" y="200" width="190" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="WbAnI61yPUeKHW3qgHZ0-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#0050ef;strokeColor=#001DBC;strokeWidth=3;endArrow=none;endFill=0;" edge="1" parent="1" source="WbAnI61yPUeKHW3qgHZ0-2" target="PeWiXmYQrxSVT2_Hujlb-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="130" as="sourcePoint" />
+            <mxPoint x="210" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WbAnI61yPUeKHW3qgHZ0-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#0050ef;strokeColor=#001DBC;strokeWidth=3;endArrow=none;endFill=0;" edge="1" parent="1" source="WbAnI61yPUeKHW3qgHZ0-3" target="PeWiXmYQrxSVT2_Hujlb-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="60" as="sourcePoint" />
+            <mxPoint x="170" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WbAnI61yPUeKHW3qgHZ0-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#0050ef;strokeColor=#001DBC;strokeWidth=3;endArrow=none;endFill=0;" edge="1" parent="1" source="WbAnI61yPUeKHW3qgHZ0-4" target="PeWiXmYQrxSVT2_Hujlb-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="100" as="sourcePoint" />
+            <mxPoint x="180" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PeWiXmYQrxSVT2_Hujlb-2" value="Jugador" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;fontSize=20;" parent="1" vertex="1">
+          <mxGeometry x="40" y="40" width="120" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

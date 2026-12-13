@@ -1,42 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\",
+  "WorkspaceRootPath": "C:\\Users\\Thiago\\Desktop\\Proyectos\\MVDO3D\\MVDO Proyecto Unity\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|c:\\users\\thiago\\desktop\\3d_mvdo\\mvdo proyecto unity\\assets\\03 - prefab\\prefab assets\\monedas\\scr_monedas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|solutionrelative:assets\\03 - prefab\\prefab assets\\monedas\\scr_monedas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7707B2BC-A271-A4A7-A8A6-30D394D6209D}|Assembly-CSharp.csproj|C:\\Users\\Thiago\\Desktop\\Proyectos\\MVDO3D\\MVDO Proyecto Unity\\assets\\02 - player\\02.1 - code\\02.1.2 - states\\playerstate02inertiamovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7707B2BC-A271-A4A7-A8A6-30D394D6209D}|Assembly-CSharp.csproj|solutionrelative:assets\\02 - player\\02.1 - code\\02.1.2 - states\\playerstate02inertiamovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\assets\\03 - prefab\\prefab assets\\crates\\scr_crate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|solutionrelative:assets\\03 - prefab\\prefab assets\\crates\\scr_crate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7707B2BC-A271-A4A7-A8A6-30D394D6209D}|Assembly-CSharp.csproj|c:\\users\\thiago\\desktop\\proyectos\\mvdo3d\\mvdo proyecto unity\\assets\\02 - player\\02.1 - code\\02.1.2 - states\\playerstate03halfpipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7707B2BC-A271-A4A7-A8A6-30D394D6209D}|Assembly-CSharp.csproj|solutionrelative:assets\\02 - player\\02.1 - code\\02.1.2 - states\\playerstate03halfpipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\assets\\09 - scripts reusables\\scr_impulsoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|solutionrelative:assets\\09 - scripts reusables\\scr_impulsoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A7684BBF-F95A-4365-4BDE-78B61B8EF994}|com.lightbug.character-controller-pro.csproj|C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\assets\\09 - packages\\character controller pro\\demo\\scripts\\states\\scr_attack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7684BBF-F95A-4365-4BDE-78B61B8EF994}|com.lightbug.character-controller-pro.csproj|solutionrelative:assets\\09 - packages\\character controller pro\\demo\\scripts\\states\\scr_attack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A7684BBF-F95A-4365-4BDE-78B61B8EF994}|com.lightbug.character-controller-pro.csproj|C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\assets\\09 - packages\\character controller pro\\demo\\scripts\\states\\normalmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7684BBF-F95A-4365-4BDE-78B61B8EF994}|com.lightbug.character-controller-pro.csproj|solutionrelative:assets\\09 - packages\\character controller pro\\demo\\scripts\\states\\normalmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\assets\\02 - character\\yourcustomstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|solutionrelative:assets\\02 - character\\yourcustomstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A7684BBF-F95A-4365-4BDE-78B61B8EF994}|com.lightbug.character-controller-pro.csproj|C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\assets\\09 - packages\\character controller pro\\implementation\\scripts\\character\\states\\characterstatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7684BBF-F95A-4365-4BDE-78B61B8EF994}|com.lightbug.character-controller-pro.csproj|solutionrelative:assets\\09 - packages\\character controller pro\\implementation\\scripts\\character\\states\\characterstatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\assets\\03 - prefab\\prefab assets\\crates\\scr_crate_effect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|solutionrelative:assets\\03 - prefab\\prefab assets\\crates\\scr_crate_effect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\assets\\09 - scripts reusables\\scr_minimizar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F051F96-5AB0-50D9-DB1C-042803BF034D}|Assembly-CSharp.csproj|solutionrelative:assets\\09 - scripts reusables\\scr_minimizar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7707B2BC-A271-A4A7-A8A6-30D394D6209D}|Assembly-CSharp.csproj|c:\\users\\thiago\\desktop\\proyectos\\mvdo3d\\mvdo proyecto unity\\assets\\02 - player\\02.1 - code\\02.1.3 - controller\\playercontroller01velocity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7707B2BC-A271-A4A7-A8A6-30D394D6209D}|Assembly-CSharp.csproj|solutionrelative:assets\\02 - player\\02.1 - code\\02.1.3 - controller\\playercontroller01velocity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,116 +22,46 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Scr_ImpulsoInicial.cs",
-              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\09 - Scripts Reusables\\Scr_ImpulsoInicial.cs",
-              "RelativeDocumentMoniker": "Assets\\09 - Scripts Reusables\\Scr_ImpulsoInicial.cs",
-              "ToolTip": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\09 - Scripts Reusables\\Scr_ImpulsoInicial.cs",
-              "RelativeToolTip": "Assets\\09 - Scripts Reusables\\Scr_ImpulsoInicial.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwDEAAABIAAAAAAAAAA==",
+              "Title": "PlayerController01Velocity.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\Proyectos\\MVDO3D\\MVDO Proyecto Unity\\Assets\\02 - Player\\02.1 - Code\\02.1.3 - Controller\\PlayerController01Velocity.cs",
+              "RelativeDocumentMoniker": "Assets\\02 - Player\\02.1 - Code\\02.1.3 - Controller\\PlayerController01Velocity.cs",
+              "ToolTip": "C:\\Users\\Thiago\\Desktop\\Proyectos\\MVDO3D\\MVDO Proyecto Unity\\Assets\\02 - Player\\02.1 - Code\\02.1.3 - Controller\\PlayerController01Velocity.cs",
+              "RelativeToolTip": "Assets\\02 - Player\\02.1 - Code\\02.1.3 - Controller\\PlayerController01Velocity.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAcwIoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-07T16:27:20.747Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Scr_Monedas.cs",
-              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\03 - Prefab\\Prefab Assets\\Monedas\\Scr_Monedas.cs",
-              "RelativeDocumentMoniker": "Assets\\03 - Prefab\\Prefab Assets\\Monedas\\Scr_Monedas.cs",
-              "ToolTip": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\03 - Prefab\\Prefab Assets\\Monedas\\Scr_Monedas.cs",
-              "RelativeToolTip": "Assets\\03 - Prefab\\Prefab Assets\\Monedas\\Scr_Monedas.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-25T16:37:30.204Z",
+              "WhenOpened": "2026-11-15T20:33:47.019Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Scr_Minimizar.cs",
-              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\09 - Scripts Reusables\\Scr_Minimizar.cs",
-              "RelativeDocumentMoniker": "Assets\\09 - Scripts Reusables\\Scr_Minimizar.cs",
-              "ToolTip": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\09 - Scripts Reusables\\Scr_Minimizar.cs",
-              "RelativeToolTip": "Assets\\09 - Scripts Reusables\\Scr_Minimizar.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-07T15:58:21.639Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Scr_Crate_Effect.cs",
-              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\03 - Prefab\\Prefab Assets\\Crates\\Scr_Crate_Effect.cs",
-              "RelativeDocumentMoniker": "Assets\\03 - Prefab\\Prefab Assets\\Crates\\Scr_Crate_Effect.cs",
-              "ToolTip": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\03 - Prefab\\Prefab Assets\\Crates\\Scr_Crate_Effect.cs",
-              "RelativeToolTip": "Assets\\03 - Prefab\\Prefab Assets\\Crates\\Scr_Crate_Effect.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-07T15:25:08.288Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Scr_Crate.cs",
-              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\03 - Prefab\\Prefab Assets\\Crates\\Scr_Crate.cs",
-              "RelativeDocumentMoniker": "Assets\\03 - Prefab\\Prefab Assets\\Crates\\Scr_Crate.cs",
-              "ToolTip": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\03 - Prefab\\Prefab Assets\\Crates\\Scr_Crate.cs",
-              "RelativeToolTip": "Assets\\03 - Prefab\\Prefab Assets\\Crates\\Scr_Crate.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAQwC4AAAAAAAAAAAAAAA==",
+              "Title": "PlayerState03HalfPipe.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\Proyectos\\MVDO3D\\MVDO Proyecto Unity\\Assets\\02 - Player\\02.1 - Code\\02.1.2 - States\\PlayerState03HalfPipe.cs",
+              "RelativeDocumentMoniker": "Assets\\02 - Player\\02.1 - Code\\02.1.2 - States\\PlayerState03HalfPipe.cs",
+              "ToolTip": "C:\\Users\\Thiago\\Desktop\\Proyectos\\MVDO3D\\MVDO Proyecto Unity\\Assets\\02 - Player\\02.1 - Code\\02.1.2 - States\\PlayerState03HalfPipe.cs",
+              "RelativeToolTip": "Assets\\02 - Player\\02.1 - Code\\02.1.2 - States\\PlayerState03HalfPipe.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowA0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-07T13:20:18.156Z"
+              "WhenOpened": "2026-11-15T20:02:53.152Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CharacterStateController.cs",
-              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\09 - Packages\\Character Controller Pro\\Implementation\\Scripts\\Character\\States\\CharacterStateController.cs",
-              "RelativeDocumentMoniker": "Assets\\09 - Packages\\Character Controller Pro\\Implementation\\Scripts\\Character\\States\\CharacterStateController.cs",
-              "ToolTip": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\09 - Packages\\Character Controller Pro\\Implementation\\Scripts\\Character\\States\\CharacterStateController.cs",
-              "RelativeToolTip": "Assets\\09 - Packages\\Character Controller Pro\\Implementation\\Scripts\\Character\\States\\CharacterStateController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAgAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "PlayerState02InertiaMovement.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\Proyectos\\MVDO3D\\MVDO Proyecto Unity\\Assets\\02 - Player\\02.1 - Code\\02.1.2 - States\\PlayerState02InertiaMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\02 - Player\\02.1 - Code\\02.1.2 - States\\PlayerState02InertiaMovement.cs",
+              "ToolTip": "C:\\Users\\Thiago\\Desktop\\Proyectos\\MVDO3D\\MVDO Proyecto Unity\\Assets\\02 - Player\\02.1 - Code\\02.1.2 - States\\PlayerState02InertiaMovement.cs",
+              "RelativeToolTip": "Assets\\02 - Player\\02.1 - Code\\02.1.2 - States\\PlayerState02InertiaMovement.cs",
+              "ViewState": "AgIAADACAAAAAAAAAAAAAEwCAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-09T23:34:11.869Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "YourCustomState.cs",
-              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\02 - Character\\YourCustomState.cs",
-              "RelativeDocumentMoniker": "Assets\\02 - Character\\YourCustomState.cs",
-              "ToolTip": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\02 - Character\\YourCustomState.cs",
-              "RelativeToolTip": "Assets\\02 - Character\\YourCustomState.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAwwDAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-09T17:18:20.744Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "NormalMovement.cs",
-              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\09 - Packages\\Character Controller Pro\\Demo\\Scripts\\States\\NormalMovement.cs",
-              "RelativeDocumentMoniker": "Assets\\09 - Packages\\Character Controller Pro\\Demo\\Scripts\\States\\NormalMovement.cs",
-              "ToolTip": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\09 - Packages\\Character Controller Pro\\Demo\\Scripts\\States\\NormalMovement.cs",
-              "RelativeToolTip": "Assets\\09 - Packages\\Character Controller Pro\\Demo\\Scripts\\States\\NormalMovement.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-09T17:17:04.057Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Scr_Attack.cs",
-              "DocumentMoniker": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\09 - Packages\\Character Controller Pro\\Demo\\Scripts\\States\\Scr_Attack.cs",
-              "RelativeDocumentMoniker": "Assets\\09 - Packages\\Character Controller Pro\\Demo\\Scripts\\States\\Scr_Attack.cs",
-              "ToolTip": "C:\\Users\\Thiago\\Desktop\\3D_Mvdo\\Mvdo Proyecto Unity\\Assets\\09 - Packages\\Character Controller Pro\\Demo\\Scripts\\States\\Scr_Attack.cs",
-              "RelativeToolTip": "Assets\\09 - Packages\\Character Controller Pro\\Demo\\Scripts\\States\\Scr_Attack.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-09T01:27:35.262Z"
+              "WhenOpened": "2026-11-12T18:05:23.448Z",
+              "EditorCaption": ""
             }
           ]
         }

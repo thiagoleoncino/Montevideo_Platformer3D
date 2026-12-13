@@ -1,0 +1,43 @@
+Guardado de Parametros.
+
+PlayerVariables00Parameters
+---------------------------------------------------------------------
+Controllers Especificos.
+
+PlayerController01Velocity
+PlayerController02Gravity
+
+PlayerController03Attacks
+PlayerController04Tricks
+PlayerController05Interactions
+
+Scr_PlayerCamara (PlayerController06Camera)
+PlayerController07Meters
+
+PlayerController08Animations
+---------------------------------------------------------------------
+Estados Principales del Jugador.
+
+PlayerState01Normal
+PlayerState02Flow
+
+Estados Secundarios.
+
+PlayerState03HalfPipe
+PlayerState04RailGirnd
+
+PlayerState05FailedState
+---------------------------------------------------------------------
+Scripts de funcion especifica
+
+PlayerScript01InputReader
+
+PlayerScript02HitBox
+PlayerScript03HurtBox
+
+PlayerScript04SurfaceDetection
+PlayerScript05ObjectDetection
+
+Scr_PlayerUI (PlayerScript0XUiManager)
+---------------------------------------------------------------------
+Scr_PlayerIdleAnimation (PlayerAnimScript01Idle)

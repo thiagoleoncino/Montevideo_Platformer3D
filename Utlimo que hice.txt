@@ -1,0 +1,15 @@
+Ultimo:
+HalfPipe usa desiredPlayerSpeed
+Creacion de PlayerController08Animations
+Mejorar salida Half Pipe (El plane se borra al salir del objeto, antes no y causaba teleports extraños)
+Mejorar miniturbo y salida al saltar o estar en charge jump en un Half Pipe
+Mejorar salida a Half Pipe, mas rapida
+
+Falta:
+-Que el cambio al up verdadero dependa del angulo de salida
+-isTricking se tiene que apagar
+-NormalState, al mantener el trigger al correr, al parar y volver acorrer no se reseetea la velocidad
+Seguir con el documento quede en State01
+
+Documentacion a Actualizar:
+02.2.2 - Documento de Configuración del Jugador

@@ -1,0 +1,5 @@
+- C# Getter and Setter: Hacer variables accescibles publicamente, pero no alterables
+- Guardar estructuras (Snipets)
+- Remplazar timers con Corutines
+- Invoke llama el codigo una vez
+- FindObjectOfType en vez de FindObjectWithTag
