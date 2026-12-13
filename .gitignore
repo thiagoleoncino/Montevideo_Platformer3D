@@ -1,10 +1,16 @@
-# Ignore the Library folder in 2D FB Project
-Mvdo Proyecto Unity/Library/
+# Carpetas generadas por Unity
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+UserSettings/
+.vs/
+.idea/
 
-# Ignore the following files and folders across the entire Unity project
-Mvdo Proyecto Unity/Library/
-
-# User-specific files
+# Archivos de IDE / usuario
 *.csproj
 *.unityproj
 *.sln
@@ -15,64 +21,28 @@ Mvdo Proyecto Unity/Library/
 *.pidb
 *.booproj
 *.svd
-
-# Unity3D generated files
-*.pidb.meta
 *.pdb
 *.mdb
 *.opendb
+*.pidb.meta
 
 # Builds
 *.apk
 *.aab
 *.unitypackage
 
-# Crashlytics generated files
+# Crashlytics
 crashlytics-build.properties
 
-# Packed Addressable Assets
-*.bin
-*.xml
+# Addressables
+addressableassetsdata/*/*.bin
+addressableassetsdata/*/*.xml
 
-# Auto-generated files
+# Otros generados
 *.log
-*.obj
-*.suo
 *.swp
-*.user
-*.userprefs
-*.pidb
-*.booproj
-*.svd
-*.psd
-*.obj
 *.bak
-
-# Asset meta data should only be ignored when the corresponding asset is also ignored
-*.meta
-
-# Hidden folders
-.*/**
-
-# Temporary files and local caches
-Temp/
-Obj/
-UnityGenerated/
-Build/
-Builds/
-Library/
-Logs/
-MemoryCaptures/
-AssetBundles/
-
-# Other generated files
 sysinfo.txt
 *.stacktrace
 *.prof
-*.diff
-*.patch
 *.dump
-
-# Unity Addressable Assets
-addressableassetsdata/*/*.bin
-addressableassetsdata/*/*.xml
