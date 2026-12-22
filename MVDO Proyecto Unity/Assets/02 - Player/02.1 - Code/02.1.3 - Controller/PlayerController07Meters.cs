@@ -1,4 +1,6 @@
 using Lightbug.CharacterControllerPro.Core;
+using Lightbug.CharacterControllerPro.Implementation;
+using Lightbug.CharacterControllerPro.Demo;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
@@ -8,6 +10,7 @@ using UnityEngine.UI;
 public class PlayerController07Meters : MonoBehaviour
 {
     public static PlayerController07Meters instance;
+    private CharacterStateController stateScriptReference;
 
     [Header("Life Meter")]
     public Image lifeImageUI;
@@ -23,11 +26,16 @@ public class PlayerController07Meters : MonoBehaviour
     public int currentCoins;
     public TMP_Text coinNumberUI;
 
+    [Space] [Header("Balance")]
+    public Slider balanceSlider;
+    public float currentBalancePoint;
+    public float maxBalancePointValue;
+
     // Start is called before the first frame update
     void Start()
     {
         instance = this;
-
+        stateScriptReference = transform.parent.GetComponentInChildren<CharacterStateController>();
         currentTurboAmount = maxTurboAmount;
 
         turboSlider.minValue = 0f;
@@ -43,6 +51,7 @@ public class PlayerController07Meters : MonoBehaviour
         currentTurboAmount = Mathf.Clamp(currentTurboAmount, 0f, maxTurboAmount);
         turboSlider.value = currentTurboAmount;
         UpdateLifeColor();
+        SetupBalanceSlider();
     }
 
     private void UpdateLifeColor()
@@ -75,4 +84,19 @@ public class PlayerController07Meters : MonoBehaviour
     {
         currentTurboAmount += amount;
     }
+
+
+//Balance Meter Ui
+    private void SetupBalanceSlider()
+    {
+        if(stateScriptReference.CurrentState is PlayerState04BalanceMovement) {balanceSlider.gameObject.SetActive(true);}
+        else {balanceSlider.gameObject.SetActive(false);}
+        
+
+        balanceSlider.minValue = -maxBalancePointValue;
+        balanceSlider.maxValue =  maxBalancePointValue;
+        balanceSlider.wholeNumbers = false;
+        balanceSlider.value = currentBalancePoint;
+    }
+
 }

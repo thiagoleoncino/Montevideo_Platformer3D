@@ -15,14 +15,12 @@ namespace Lightbug.CharacterControllerPro.Demo
             Neutral,    //-- Idle, Neutral move
             Skate,      //-- Stick movement
 
-            Fall,       //-- Airborn, Neutral move
+            Fall,       //-- Airborne, Neutral air move
             TapJump,    //-- Tap jump
             Charging,   //-- Charging Jump
             ChargeJump, //-- Charge Jump
-            PipeJump,   //-- Pipe Jump
 
             Break,      //-- Breaking
-            Trick       //-- Doing tricks
         }
         [SerializeField]
         [Space(5)] private InertiaAction stateAction;
@@ -42,13 +40,13 @@ namespace Lightbug.CharacterControllerPro.Demo
         //Direction Variables
         protected Vector3 targetLookingDirection = default(Vector3); //Player looking direction             
         private float playerSide; //Player Side
-        private float baseRotation;
+        //private float baseRotation;
         private bool playerAirAction;
         [Space(5)]
 
         //Velocity handeling
         private bool breakInputReady = false;
-        private bool halfpipeAirExitPerformed = false;
+        //private bool halfpipeAirExitPerformed = false;
         Vector3 airbornePlanarVelocity;
 
         //Jump Variables
@@ -82,7 +80,7 @@ namespace Lightbug.CharacterControllerPro.Demo
             interactionController = GetComponent<PlayerController05Interactions>();
 
             playerJumpsLeft = gravityController.playerJump.maxPlayerJumps;
-            baseRotation = directionParameters.groundRotationSpeed;
+            //baseRotation = directionParameters.groundRotationSpeed;
         }
 
         //Handle character teleportation and resets the direction is looking
@@ -115,7 +113,7 @@ namespace Lightbug.CharacterControllerPro.Demo
 
             //Entering to the state Half Pipe - Spring
             velocityController.surfaceDetection.halfPipeTrayectory = null;
-            halfpipeAirExitPerformed = false;
+            //halfpipeAirExitPerformed = false;
             flowHorizontalParameters.exitingToHalfPipe = false;
         }
         public override void ExitBehaviour(float dt, CharacterState fromState)
@@ -168,7 +166,7 @@ namespace Lightbug.CharacterControllerPro.Demo
             {
                 velocityController.playerSurface.playerInTheGround = true;
                 flowHorizontalParameters.playerIsCharging = stateAction == InertiaAction.Charging;
-                halfpipeAirExitPerformed = false;
+                //halfpipeAirExitPerformed = false;
                 //flowVerticalParameters.verticalAirExitPerformed = false;
             }
             else
@@ -201,13 +199,19 @@ namespace Lightbug.CharacterControllerPro.Demo
             //Turbo 
             if (stateAction != InertiaAction.Break) {velocityController.AddTurbo(CharacterActor, CharacterActions.turbo.value);}
             //Mini Turbo
-            if (CharacterActions.interaction.Started) { velocityController.AddMiniTurbo(CharacterActor, velocityController.playerAcceleration.miniTurboSpeed); }
+            //if (CharacterActions.interaction.Started) { velocityController.AddMiniTurbo(CharacterActor, velocityController.playerAcceleration.miniTurboSpeed); }
 
         }
         protected virtual void HandleDirection(float dt)
         { HandleLookingDirection(dt); }
         protected virtual void HandleVelocity(float dt)
-        { ProcessVerticalMovement(dt); ProcessPlanarMovement(dt); AirborneVelocity();}
+        { 
+            ProcessVerticalMovement(dt); 
+            ProcessPlanarMovement(dt); 
+            //AirborneVelocity();
+            DetectAirExit();
+        }
+
         void ProcessVerticalMovement(float dt)
         {
             gravityController.ApplyInertiaGravity(flowHorizontalParameters.stickToGroundForce, flowHorizontalParameters.currentGroundNormal, dt);
@@ -221,8 +225,8 @@ namespace Lightbug.CharacterControllerPro.Demo
         void ResolveAction()
         {
             //Pipe Jump [Object Interaction]
-            if (halfpipeAirExitPerformed)
-            { stateAction = InertiaAction.PipeJump; return; }
+            //if (halfpipeAirExitPerformed)
+            //{ stateAction = InertiaAction.PipeJump; return; }
 
             //Falling [No Input]
             if (!playerAirAction)
@@ -302,12 +306,11 @@ namespace Lightbug.CharacterControllerPro.Demo
         #region
         void HandleLookingDirection(float dt)
         {
-            DetectAirExit();
-
             if (!CharacterActor.IsGrounded) { AirDirection(dt); return; }
             if (CharacterActor.IsGrounded) { GroundDirection(dt); return; }
         }
         
+        //!HERE HALF PIPE -------------
         void DetectAirExit()
         {
             if (flowVerticalParameters.wasGroundedLastFrame && !CharacterActor.IsGrounded)
@@ -366,7 +369,7 @@ namespace Lightbug.CharacterControllerPro.Demo
                 switch (stateAction)
                 {
                     case InertiaAction.Charging: return 0.45f;
-                    default: return baseRotation;
+                    default: return directionParameters.groundRotationSpeed;
                 }
             }
 
@@ -401,6 +404,8 @@ namespace Lightbug.CharacterControllerPro.Demo
             flowHorizontalParameters.lastGroundNormal = smoothGroundNormal;
             CharacterActor.Up = smoothGroundNormal;
         }
+
+
         //Solves collideng into walls and traveling to them
         void UpdateDynamicUpPermission() 
         {

@@ -20,21 +20,23 @@ namespace Lightbug.CharacterControllerPro.Demo
         //Reference to the script that stores the variables
         private PlayerController01Velocity velocityController;
         private PlayerController05Interactions interactionController;
+        private PlayerController07Meters meterController;
+
 
         [Space(5)] //Rail Path Variables
         public bool isRailGrinding;
         public PathCreator actualRailPath;
         public EndOfPathInstruction railEndType;
-
-        public bool arreglate;
         
         //Reference to the Balance Parameters
         [Space(5)] public balanceParameters balanceParameters = new balanceParameters();
-        
+
         //Position and direction of the rail
         private Vector3 stableUp;
         private float railPosition;
         private float railDirection = 1;
+        private float lastBalanceDirection = 1f;
+        public bool playerLostBalance;
 
         #endregion
 
@@ -47,6 +49,7 @@ namespace Lightbug.CharacterControllerPro.Demo
             base.Awake();
             velocityController = GetComponent<PlayerController01Velocity>();
             interactionController = GetComponent<PlayerController05Interactions>();
+            meterController = GetComponent<PlayerController07Meters>();
         }
         #endregion
 
@@ -89,12 +92,19 @@ namespace Lightbug.CharacterControllerPro.Demo
             return base.CheckEnterTransition(fromState);
         }
 
+        public override void EnterBehaviour(float dt, CharacterState fromState)
+        {
+            balanceParameters.playerActualBalancePoint = 0f;
+            playerLostBalance = false;
+        }
+
         // Write your transitions here
         public override void CheckExitTransition()
         {
             //Jumping of the Rail. Change to Flow Movement
             if (CharacterActions.jump.Started)
             {
+                RailJump();
                 isRailGrinding = false;
                 CharacterStateController.EnqueueTransition<PlayerState02InertiaMovement>();
                 interactionController.DeactivateRail();
@@ -111,6 +121,13 @@ namespace Lightbug.CharacterControllerPro.Demo
                 CharacterStateController.EnqueueTransition<PlayerState02InertiaMovement>();
                 interactionController.DeactivateRail();
             } 
+
+            //Change to Fail State if player is Hit
+            if (interactionController.playerHit || playerLostBalance)
+            { CharacterStateController.EnqueueTransition<PlayerState05Fail>(); 
+                balanceParameters.playerActualBalancePoint = 0f;
+                playerLostBalance = false;
+            }
         }
 
         #endregion
@@ -122,12 +139,10 @@ namespace Lightbug.CharacterControllerPro.Demo
         {
             HandleRailVariables(dt);
             HandleRailGrind(dt);
-
-            //if (actualRailPath != null) {}
-            //else { CharacterStateController.EnqueueTransition<PlayerState02InertiaMovement>(); isRailGrinding = false; }
+            UpdateBalanceBar();
         }
         
-        //Update the nessesary variables
+        //Update the necessary variables
         protected virtual void HandleRailVariables(float dt)
         {
             //Rail position and up
@@ -174,6 +189,36 @@ namespace Lightbug.CharacterControllerPro.Demo
             Quaternion targetRot = Quaternion.LookRotation(forward, stableUp);
 
             CharacterActor.Rotation = Quaternion.Slerp(CharacterActor.Rotation, targetRot, 12f * dt);
+
+        }
+
+        //Jump action logic function
+        void RailJump()
+        {
+            //Force not grounded
+            if (CharacterActor.IsGrounded) CharacterActor.ForceNotGrounded();
+            
+            //Decides the horizontal direction when jumping depending on the last direction of the balance
+            float balanceAmount = balanceParameters.playerActualBalancePoint / balanceParameters.maxBalancePointValue;
+            //Jump code
+            CharacterActor.Velocity = (CharacterActor.Forward * balanceParameters.balanceSpeedMovement) + (CharacterActor.Right * balanceAmount * balanceParameters.balanceSpeedMovement) + (CharacterActor.Up * 4f);
+        }
+
+        //Balance Bar Function
+        private void UpdateBalanceBar()
+        {
+            if (CharacterActions.tleft.value) { lastBalanceDirection = -1f; }
+            else if (CharacterActions.tright.value) { lastBalanceDirection = 1f; }
+
+            // Moves to last direction
+            balanceParameters.playerActualBalancePoint += lastBalanceDirection * balanceParameters.balanceSpeedMovement * Time.deltaTime;
+
+            meterController.currentBalancePoint = balanceParameters.playerActualBalancePoint;
+            meterController.maxBalancePointValue = balanceParameters.maxBalancePointValue;
+
+            //Player fails Mini game   
+            if(balanceParameters.playerActualBalancePoint > balanceParameters.maxBalancePointValue || balanceParameters.playerActualBalancePoint < -balanceParameters.maxBalancePointValue)
+            { playerLostBalance = true; }
 
         }
 

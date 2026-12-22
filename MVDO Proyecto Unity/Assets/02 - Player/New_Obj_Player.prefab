@@ -474,8 +474,8 @@ MonoBehaviour:
   playerSurface:
     playerInTheGround: 0
     speedMaterialMultiplier: 0
-    slopeAccelerationUp: 0.5
-    slopeAccelerationDown: 1.2
+    slopeAccelerationUp: 0.25
+    slopeAccelerationDown: 5
     slopeMinimumVelocity: 11
     slopeMaximumaAngle: 65
   surfaceDetection: {fileID: 2490935168429086129}
@@ -580,10 +580,13 @@ MonoBehaviour:
   currentLifeAmount: 0
   maxLifeAmount: 100
   turboSlider: {fileID: 0}
-  currentTurboAmount: 10
-  maxTurboAmount: 100
+  currentTurboAmount: 50
+  maxTurboAmount: 50
   currentCoins: 0
   coinNumberUI: {fileID: 0}
+  balanceSlider: {fileID: 0}
+  currentBalancePoint: 0
+  maxBalancePointValue: 25
 --- !u!114 &7675424579397836514
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -632,7 +635,7 @@ MonoBehaviour:
   runtimeAnimatorController: {fileID: 9100000, guid: 33ad5c988aca6eb44b2b0cc0a519c0f4, type: 2}
   stateAction: 0
   directionParameters:
-    groundRotationSpeed: 1.25
+    groundRotationSpeed: 1.5
     airRotationSpeed: 1
     lookingDirectionMode: 0
     target: {fileID: 0}
@@ -692,13 +695,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   overrideAnimatorController: 1
-  runtimeAnimatorController: {fileID: 9100000, guid: 33ad5c988aca6eb44b2b0cc0a519c0f4, type: 2}
+  runtimeAnimatorController: {fileID: 9100000, guid: 8aa525f2034b17f49b38d1eb32e4f521, type: 2}
   isRailGrinding: 0
   actualRailPath: {fileID: 0}
   railEndType: 2
   balanceParameters:
     balanceSpeedMovement: 5
     balanceMinSpeedMovement: 2
+    playerActualBalancePoint: 0
+    maxBalancePointValue: 25
+  playerLostBalance: 0
 --- !u!114 &7557208902475981620
 MonoBehaviour:
   m_ObjectHideFlags: 0

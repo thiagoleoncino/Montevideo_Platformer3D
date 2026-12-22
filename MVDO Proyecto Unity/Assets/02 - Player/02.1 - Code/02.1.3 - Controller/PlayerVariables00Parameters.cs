@@ -188,6 +188,10 @@ namespace Lightbug.CharacterControllerPro.Demo
         [Header("Balance Movement")]
         public float balanceSpeedMovement;
         public float balanceMinSpeedMovement;
+        
+        [Space(5)] [Header("Balance Point")]
+        public float playerActualBalancePoint;
+        public float maxBalancePointValue; 
     }
 
 }
